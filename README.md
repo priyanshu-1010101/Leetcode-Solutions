@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0389-find-the-difference) |
+| [0394-decode-string](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0434-number-of-segments-in-a-string) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0342-power-of-four) |
+| [0394-decode-string](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0394-decode-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -353,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0224-basic-calculator](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0224-basic-calculator) |
+| [0394-decode-string](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0394-decode-string) |
 | [0682-baseball-game](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 ## Memoization
