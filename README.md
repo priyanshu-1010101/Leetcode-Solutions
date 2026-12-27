@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0204-count-primes) |
+| [0223-rectangle-area](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 | [0224-basic-calculator](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0258-add-digits) |
@@ -473,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 | [0593-valid-square](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0593-valid-square) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1266-minimum-time-visiting-all-points](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/1266-minimum-time-visiting-all-points) |
