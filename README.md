@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0441-arranging-coins) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0486-predict-the-winner](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 | [0593-valid-square](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0593-valid-square) |
 | [0670-maximum-swap](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0670-maximum-swap) |
 | [0908-smallest-range-i](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0908-smallest-range-i) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
+| [0486-predict-the-winner](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 | [0495-teemo-attacking](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0495-teemo-attacking) |
 | [0498-diagonal-traverse](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0498-diagonal-traverse) |
 | [0611-valid-triangle-number](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0611-valid-triangle-number) |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0342-power-of-four) |
 | [0394-decode-string](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0394-decode-string) |
+| [0486-predict-the-winner](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 ## Binary Search
 |  |
 | ------- |
@@ -370,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0343-integer-break) |
 | [0435-non-overlapping-intervals](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
+| [0486-predict-the-winner](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0926-flip-string-to-monotone-increasing) |
 ## Stack
 |  |
@@ -406,10 +410,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0292-nim-game) |
+| [0486-predict-the-winner](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 ## Game Theory
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0292-nim-game) |
+| [0486-predict-the-winner](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 ## Nim Game
 |  |
 | ------- |
@@ -540,4 +546,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0202-happy-number) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/priyanshu-1010101/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
